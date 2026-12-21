@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "topSources": [
     {
       "title": "seryn.vn (carry-forward, không hiện trong SERP hôm nay)",
@@ -169,7 +169,7 @@
       "url": "https://www.facebook.com/people/Phòng-Khám-Đa-Khoa-Seryn/100095083541326/",
       "accountType": "",
       "sentiment": "Tích cực",
-      "note": "Carry-forward (footer seryn.vn); không index qua 18 lượt site: hôm nay 20/12"
+      "note": "Carry-forward (footer seryn.vn); không index qua 18 lượt site: hôm nay 21/12"
     },
     {
       "platform": "YouTube",
@@ -255,7 +255,7 @@
   "alerts": [
     {
       "level": "",
-      "type": "⚠️ CẢNH BÁO ĐỎ: Không phát hiện Cảnh báo Đỏ nào ngày 2026-12-20",
+      "type": "⚠️ CẢNH BÁO ĐỎ: Không phát hiện Cảnh báo Đỏ nào ngày 2026-12-21",
       "source": "-",
       "date": "-",
       "summary": "",
@@ -304,28 +304,28 @@
   ],
   "activityLog": [
     {
-      "time": "2026-12-20",
+      "time": "2026-12-21",
       "step": "Tìm kiếm Google",
-      "result": "16 từ khóa WebSearch — không nguồn mới; chỉ UESP 'Online:Seryn' (game) chứa đúng 'Seryn'; không truy vấn nào trả seryn.vn/báo PR/MXH chính thức (carry-forward)",
+      "result": "16 từ khóa WebSearch — không nguồn mới; chỉ UESP 'Online:Seryn' (game) chứa đúng 'Seryn'; không truy vấn nào trả seryn.vn/báo PR/MXH chính thức",
       "note": "-"
     },
     {
-      "time": "2026-12-20",
+      "time": "2026-12-21",
       "step": "Mạng xã hội",
       "result": "18 lượt site:facebook/tiktok/youtube — không kênh mới; Vinmec thuốc Seryn xuất hiện lại ở 2 truy vấn (đã có)",
       "note": "-"
     },
     {
-      "time": "2026-12-20",
+      "time": "2026-12-21",
       "step": "So sánh báo cáo trước",
-      "result": "Đối chiếu 2026-12-19 (có báo cáo gốc, không cần tạo bù). 0 nguồn mới.",
+      "result": "Đối chiếu 2026-12-20 (có báo cáo gốc, không cần tạo bù). 0 nguồn mới.",
       "note": "-"
     },
     {
       "time": "01:06 UTC",
       "step": "Upload Drive",
       "result": "OK 6.1 (Shared Drive folder 1BZHU..., convert Google Sheet)",
-      "note": "https://docs.google.com/spreadsheets/d/1E5DLitluWZjRt5xMInmWfmm1R-bdKYREq3le2x0iCj0/edit"
+      "note": "https://docs.google.com/spreadsheets/d/14noZBaDSr6QavNTXOlkPutXvTJPLIV0C7wTxIHuJ4Sk/edit"
     },
     {
       "time": "01:07 UTC",
