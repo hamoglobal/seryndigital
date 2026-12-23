@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "topSources": [
     {
       "title": "seryn.vn — trang chủ",
@@ -10,7 +10,7 @@
       "isNew": false
     },
     {
-      "title": "seryn.vn — 26 trang con (gộp 1 dòng)",
+      "title": "seryn.vn — 27 trang con (gộp 1 dòng)",
       "url": "https://seryn.vn/blog-detail/review-vien-tham-my-seryn/",
       "domain": "seryn.vn",
       "type": "Tích cực",
@@ -55,7 +55,7 @@
       "domain": "afamily.vn",
       "type": "Tích cực",
       "sentiment": "unknown",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "Soha — SERYN Clinic: Tự hào đội ngũ y bác sĩ",
@@ -63,12 +63,20 @@
       "domain": "soha.vn",
       "type": "Tích cực",
       "sentiment": "unknown",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "AFamily — BS. CKI Vũ Trung Hiếu: Không phải mọi dấu hiệu tuổi tác...",
       "url": "https://afamily.vn/bs-cki-vu-trung-hieu-khong-phai-moi-dau-hieu-tuoi-tac-deu-can-duoc-xoa-di-236260925124734892.chn",
       "domain": "afamily.vn",
+      "type": "Tích cực",
+      "sentiment": "unknown",
+      "isNew": false
+    },
+    {
+      "title": "Tạp chí Đẹp — BS. CKI Vũ Trung Hiếu: Một nếp nhăn khách hàng nhìn thấy...",
+      "url": "https://dep.com.vn/bac-si-cki-vu-trung-hieu-mot-nep-nhan-khach-hang-nhin-thay-doi-khi-chi-la-phan-noi-cua-su-lao-hoa/",
+      "domain": "dep.com.vn",
       "type": "Tích cực",
       "sentiment": "unknown",
       "isNew": false
@@ -106,6 +114,14 @@
       "isNew": false
     },
     {
+      "title": "ess.seryn.vn — SERYN HRM / Cổng nhân viên (ESS Portal)",
+      "url": "https://ess.seryn.vn/",
+      "domain": "ess.seryn.vn",
+      "type": "Tích cực",
+      "sentiment": "unknown",
+      "isNew": true
+    },
+    {
       "title": "TopCV — Công ty CP Quốc tế Medpro Asia",
       "url": "https://www.topcv.vn/cong-ty/cong-ty-co-phan-quoc-te-medpro-asia/254685.html",
       "domain": "topcv.vn",
@@ -119,7 +135,7 @@
       "domain": "review-lamdep.com",
       "type": "Trung tính",
       "sentiment": "unknown",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "Meogiamcan.com — Đánh giá thẩm mỹ viện SERYN",
@@ -127,12 +143,20 @@
       "domain": "meogiamcan.com",
       "type": "Trung tính",
       "sentiment": "unknown",
-      "isNew": true
+      "isNew": false
     },
     {
       "title": "VietnamClinic.com — SERYN Cosmetic Surgery Clinic Hanoi",
       "url": "https://vietnamclinic.com/vn/providers/seryn-cosmetic-surgery-clinic-hanoi",
       "domain": "vietnamclinic.com",
+      "type": "Trung tính",
+      "sentiment": "unknown",
+      "isNew": false
+    },
+    {
+      "title": "FindGlocal — 'Life at SERYN'",
+      "url": "https://www.findglocal.com/VN/Ho-Chi-Minh-City/899873550354970/Life-at-SERYN",
+      "domain": "findglocal.com",
       "type": "Trung tính",
       "sentiment": "unknown",
       "isNew": true
@@ -217,7 +241,7 @@
       "url": "https://www.facebook.com/phongkhamdakhoaseryn/",
       "accountType": "",
       "sentiment": "Tích cực",
-      "note": "Đã xác nhận sở hữu; được dẫn trong bài AFamily (25/09) và seryn.vn. Không hiện trong tìm kiếm Facebook 22/12"
+      "note": "Đã xác nhận sở hữu; được dẫn trên seryn.vn và báo Đẹp, AFamily. Không hiện trong tìm kiếm Facebook 23/12"
     },
     {
       "platform": "Facebook",
@@ -225,7 +249,7 @@
       "url": "https://www.facebook.com/people/Phòng-Khám-Đa-Khoa-Seryn/100095083541326/",
       "accountType": "",
       "sentiment": "Tích cực",
-      "note": "Có trong footer seryn.vn 22/12; không hiện trong tìm kiếm Facebook"
+      "note": "Có trong footer seryn.vn 23/12; không hiện trong tìm kiếm Facebook"
     },
     {
       "platform": "TikTok",
@@ -233,7 +257,7 @@
       "url": "https://www.tiktok.com/@serynclinic",
       "accountType": "",
       "sentiment": "Tích cực",
-      "note": "Có trong footer seryn.vn 22/12; không hiện trong tìm kiếm TikTok"
+      "note": "Có trong footer seryn.vn 23/12; không hiện trong tìm kiếm TikTok"
     },
     {
       "platform": "LinkedIn",
@@ -244,12 +268,20 @@
       "note": "Carry-forward; không kiểm tra lại hôm nay"
     },
     {
+      "platform": "Facebook",
+      "account": "",
+      "url": "https://www.facebook.com/SERYNVIETNAM888/",
+      "accountType": "",
+      "sentiment": "Trung tính",
+      "note": "Lần đầu ghi nhận 23/12, qua hồ sơ TopCV của Medpro Asia và FindGlocal. Nhiều khả năng là trang tuyển dụng/nội bộ của SERYN nhưng chưa có trong danh sách xác nhận; chưa mở trực tiếp trang Facebook. Chờ khách xác nhận"
+    },
+    {
       "platform": "YouTube",
       "account": "",
       "url": "https://www.youtube.com/@phongkhamdakhoaseryn",
       "accountType": "",
       "sentiment": "Trung tính",
-      "note": "Có trong footer seryn.vn 22/12; chờ khách xác nhận có trùng kênh UCojQ10-ZUGAt4hOpbMqaIZA"
+      "note": "Có trong footer seryn.vn 23/12; chờ khách xác nhận có trùng kênh UCojQ10-ZUGAt4hOpbMqaIZA"
     },
     {
       "platform": "YouTube",
@@ -305,7 +337,7 @@
       "url": "https://www.facebook.com/people/Seryn/100089692726212/",
       "accountType": "",
       "sentiment": "Trung tính",
-      "note": "Lần đầu ghi nhận 22/12. Trùng tên, không liên quan SERYN Clinic; trang nhỏ (39 lượt thích)"
+      "note": "Ghi nhận lần đầu 22/12; hiện lại 23/12 (từ khóa 'thẩm mỹ seryn'). Trùng tên, không liên quan SERYN Clinic; 39 lượt thích"
     },
     {
       "platform": "Facebook",
@@ -313,7 +345,7 @@
       "url": "https://www.facebook.com/61551917578655/",
       "accountType": "",
       "sentiment": "Trung tính",
-      "note": "Trùng tên, không liên quan; tái xuất hiện (từng ghi nhận 05/2026)"
+      "note": "Trùng tên, không liên quan; hiện 23/12 (từ khóa 'Seryn Clinic')"
     },
     {
       "platform": "YouTube",
@@ -321,7 +353,7 @@
       "url": "https://music.youtube.com/channel/UCbLzhV1DiQ8sPIov4UiCDMQ",
       "accountType": "",
       "sentiment": "Trung tính",
-      "note": "Trùng tên, không liên quan; tái xuất hiện (từng ghi nhận 07/2026)"
+      "note": "Trùng tên, không liên quan (carry-forward, không hiện trong kết quả 23/12)"
     },
     {
       "platform": "Đối chiếu trùng tên",
@@ -335,9 +367,9 @@
   "alerts": [
     {
       "level": "",
-      "type": "CẢNH BÁO ĐỎ: Không phát hiện mục nào ngày 2026-12-22",
+      "type": "CẢNH BÁO ĐỎ: Không phát hiện mục nào ngày 2026-12-23",
       "source": "-",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "summary": "",
       "action": ""
     },
@@ -353,7 +385,7 @@
       "level": "",
       "type": "(Vàng) 2 trang seryn.vn có nội dung sai thương hiệu",
       "source": "https://seryn.vn/chinh-sach-giao-nhan-va-kiem-hang/",
-      "date": "2026-12-22",
+      "date": "2026-12-22 → nay",
       "summary": "",
       "action": ""
     },
@@ -361,15 +393,39 @@
       "level": "",
       "type": "(Vàng) Review-lamdep.com gắn nhầm Facebook của cơ sở khác vào hồ sơ Seryn",
       "source": "https://review-lamdep.com/phong-kham-da-khoa-seryn/",
-      "date": "2026-12-22",
+      "date": "2026-12-22 → nay",
       "summary": "",
       "action": ""
     },
     {
       "level": "",
-      "type": "(Vàng) 3 bài PR ghi nhầm địa chỉ '45 Xã Đàn'",
+      "type": "(Vàng) 4 bài PR ghi nhầm địa chỉ '45 Xã Đàn'",
       "source": "https://vietnamnet.vn/trai-nghiem-tre-hoa-da-cao-cap-tai-seryn-clinic-2529809.html",
-      "date": "2026-12-22",
+      "date": "2026-12-22 → nay",
+      "summary": "",
+      "action": ""
+    },
+    {
+      "level": "",
+      "type": "(Vàng) MỚI: Fanpage 'Life at SERYN' chưa có trong danh sách xác nhận",
+      "source": "https://www.facebook.com/SERYNVIETNAM888/",
+      "date": "2026-12-23",
+      "summary": "",
+      "action": ""
+    },
+    {
+      "level": "",
+      "type": "(Vàng) MỚI: Cổng nhân viên ess.seryn.vn hiện trên kết quả tìm kiếm",
+      "source": "https://ess.seryn.vn/",
+      "date": "2026-12-23",
+      "summary": "",
+      "action": ""
+    },
+    {
+      "level": "",
+      "type": "(Vàng) MỚI: Ngày cấp ĐKKD Medpro Asia có thể không thống nhất trên seryn.vn",
+      "source": "https://seryn.vn/",
+      "date": "2026-12-23",
       "summary": "",
       "action": ""
     },
@@ -408,37 +464,37 @@
   ],
   "activityLog": [
     {
-      "time": "2026-12-22",
+      "time": "2026-12-23",
       "step": "Tìm kiếm Google",
-      "result": "16 từ khóa ở chế độ mở rộng + 2 lượt chế độ thường để đối chứng + 2 truy vấn bổ sung. seryn.vn hiện trở lại; 7 bài báo PR xuất hiện (2 bài lần đầu ghi nhận)",
+      "result": "16 từ khóa ở chế độ mở rộng + 4 truy vấn bổ sung. seryn.vn và 8 bài báo PR hiện trong kết quả",
       "note": "-"
     },
     {
-      "time": "2026-12-22",
+      "time": "2026-12-23",
       "step": "Mạng xã hội",
-      "result": "18 lượt (6 từ khóa x 3 nền tảng) + 1 lượt đối chứng; 15 lượt dùng bộ lọc tên miền thay cho 'site:'. Không kênh chính thức nào hiện trong tìm kiếm",
+      "result": "18 lượt (6 từ khóa x 3 nền tảng), dùng bộ lọc tên miền thay cho 'site:'. Không kênh chính thức nào hiện trong tìm kiếm",
       "note": "-"
     },
     {
-      "time": "2026-12-22",
+      "time": "2026-12-23",
       "step": "Mở trang kiểm tra",
-      "result": "6/7 trang đọc được: seryn.vn (2 trang), AFamily, Soha, Review-lamdep, VietnamClinic",
-      "note": "Lỗi: meogiamcan.com chặn đọc tự động"
+      "result": "8/8 trang đọc được: seryn.vn (4 trang), ess.seryn.vn, Tạp chí Đẹp, Review-lamdep, FindGlocal",
+      "note": "-"
     },
     {
-      "time": "2026-12-22",
+      "time": "2026-12-23",
       "step": "So sánh báo cáo trước",
-      "result": "Đối chiếu 2026-12-21 (có báo cáo gốc, không cần tạo bù) và toàn bộ báo cáo từ 05/2026. 5 nguồn mới",
+      "result": "Đối chiếu 2026-12-22 (có báo cáo gốc, không cần tạo bù) và các báo cáo từ 05/2026. 2 nguồn mới",
       "note": "-"
+    },
+    {
+      "time": "08:07 (giờ VN)",
+      "step": "Upload Drive",
+      "result": "OK 6.1 (Shared Drive folder 1BZHU..., convert Google Sheet)",
+      "note": "https://docs.google.com/spreadsheets/d/1hx1jnMCSx8HNNlJFYGvVngb8d0q00ob3wzWpVIgGX4w/edit"
     },
     {
       "time": "08:08 (giờ VN)",
-      "step": "Upload Drive",
-      "result": "OK 6.1 (Shared Drive folder 1BZHU..., convert Google Sheet)",
-      "note": "https://docs.google.com/spreadsheets/d/1VInPmShqH_lwp3CELjafq8iQssDKsLuW7t4icjLi_iM/edit"
-    },
-    {
-      "time": "08:09 (giờ VN)",
       "step": "Sao chép ingest",
       "result": "OK 5b (copy .xlsx và .csv, đã đối chiếu trùng khớp)",
       "note": "D:\\APP Seryn\\seryn-digital-app\\reports\\incoming\\"
