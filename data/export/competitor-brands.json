@@ -28030,5 +28030,133 @@
       "note": "Chưa phát hiện vi phạm đáng chú ý trong đợt tra cứu (lưu ý phân biệt với Phòng khám đa khoa Thái Hà - đơn vị khác)",
       "mainSources": ""
     }
+  ],
+  "2026-12-26": [
+    {
+      "brand": "Bệnh viện thẩm mỹ Kangnam",
+      "badNews": 26,
+      "newArticles": 22,
+      "riskLevel": "high",
+      "riskRaw": "Cao",
+      "note": "Có xử phạt/vi phạm pháp lý ghi nhận, cần theo dõi sát",
+      "mainSources": ""
+    },
+    {
+      "brand": "Lavender By Chang",
+      "badNews": 21,
+      "newArticles": 17,
+      "riskLevel": "high",
+      "riskRaw": "Cao",
+      "note": "Có xử phạt/vi phạm pháp lý ghi nhận, cần theo dõi sát",
+      "mainSources": ""
+    },
+    {
+      "brand": "Thẩm mỹ viện Ngọc Dung",
+      "badNews": 19,
+      "newArticles": 26,
+      "riskLevel": "high",
+      "riskRaw": "Cao",
+      "note": "Có xử phạt/vi phạm pháp lý ghi nhận, cần theo dõi sát",
+      "mainSources": ""
+    },
+    {
+      "brand": "Viện thẩm mỹ KangJin Sejung",
+      "badNews": 14,
+      "newArticles": 9,
+      "riskLevel": "high",
+      "riskRaw": "Cao",
+      "note": "Có xử phạt/vi phạm pháp lý ghi nhận, cần theo dõi sát",
+      "mainSources": ""
+    },
+    {
+      "brand": "Thẩm mỹ Thu Cúc",
+      "badNews": 13,
+      "newArticles": 58,
+      "riskLevel": "high",
+      "riskRaw": "Cao",
+      "note": "Có vi phạm pháp lý/hình sự liên quan ghi nhận, cần theo dõi sát",
+      "mainSources": ""
+    },
+    {
+      "brand": "Thẩm mỹ Seoul",
+      "badNews": 13,
+      "newArticles": 15,
+      "riskLevel": "high",
+      "riskRaw": "Cao",
+      "note": "Có xử phạt/vi phạm pháp lý ghi nhận (nhiều lần vi phạm ở các chi nhánh/nhãn hiệu liên quan), cần theo dõi sát",
+      "mainSources": ""
+    },
+    {
+      "brand": "Thanh Hằng Beauty Medi",
+      "badNews": 7,
+      "newArticles": 25,
+      "riskLevel": "high",
+      "riskRaw": "Cao",
+      "note": "Có xử phạt/vi phạm pháp lý ghi nhận, cần theo dõi sát",
+      "mainSources": ""
+    },
+    {
+      "brand": "Thẩm mỹ viện Xuân Hương",
+      "badNews": 4,
+      "newArticles": 30,
+      "riskLevel": "medium",
+      "riskRaw": "Trung bình",
+      "note": "Có ghi nhận vi phạm nhưng mức độ hạn chế / chưa xác nhận cùng pháp nhân",
+      "mainSources": ""
+    },
+    {
+      "brand": "Viện thẩm mỹ Dr. Hải Lê",
+      "badNews": 3,
+      "newArticles": 26,
+      "riskLevel": "medium",
+      "riskRaw": "Trung bình",
+      "note": "Tín hiệu mạng xã hội tiêu cực (chưa xác thực), chưa ghi nhận xử phạt chính thức",
+      "mainSources": ""
+    },
+    {
+      "brand": "Viện thẩm mỹ Bally",
+      "badNews": 3,
+      "newArticles": 9,
+      "riskLevel": "medium",
+      "riskRaw": "Trung bình",
+      "note": "Có ghi nhận vi phạm nhưng mức độ hạn chế (tin cũ)",
+      "mainSources": ""
+    },
+    {
+      "brand": "Thẩm mỹ Hongkong",
+      "badNews": 2,
+      "newArticles": 8,
+      "riskLevel": "medium",
+      "riskRaw": "Trung bình",
+      "note": "Có ghi nhận vi phạm nhưng mức độ hạn chế (tin cũ)",
+      "mainSources": ""
+    },
+    {
+      "brand": "Thẩm mỹ viện VITA Clinic",
+      "badNews": 1,
+      "newArticles": 12,
+      "riskLevel": "low",
+      "riskRaw": "Thấp",
+      "note": "Chưa có tin xử phạt chính thức; chỉ có phản ánh chưa xác thực trên mạng xã hội",
+      "mainSources": ""
+    },
+    {
+      "brand": "Thẩm mỹ viện Dr. Thái Hà",
+      "badNews": 0,
+      "newArticles": 4,
+      "riskLevel": "low",
+      "riskRaw": "Thấp",
+      "note": "Chưa phát hiện vi phạm đáng chú ý trong đợt tra cứu (lưu ý phân biệt với Phòng khám đa khoa Thái Hà - đơn vị khác)",
+      "mainSources": ""
+    },
+    {
+      "brand": "Thẩm mỹ viện VietCharm",
+      "badNews": 0,
+      "newArticles": 4,
+      "riskLevel": "low",
+      "riskRaw": "Thấp",
+      "note": "Chưa phát hiện vi phạm đáng chú ý trong đợt tra cứu",
+      "mainSources": ""
+    }
   ]
 }
